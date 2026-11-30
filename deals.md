@@ -111,3 +111,20 @@ title: Current Deals
 A low headline price is not enough. The daily watch checks **access type, usable quota, expiry, privacy/training terms, region, rate limits, latency, model identity, and whether the endpoint actually works in common coding agents** before calling something a bargain.
 
 Plans that expose an API-shaped key but explicitly restrict it to interactive coding/agent clients are classified **specific-client/tool-oriented**, not general backend API access. Azure Direct serverless token pricing, partner offers such as Fireworks-on-Foundry, Azure provisioned throughput and managed GPU compute are also kept separate because their economics and privacy boundaries are not interchangeable.
+
+
+---
+
+## November 30, 2026 verification addendum
+
+The following changes were verified against current first-party pages on November 30, 2026:
+
+- **OpenRouter free pool rotated.** The current free collection highlights **Nemotron 3 Ultra**, **ERNIE-5.5-Flash-Preview**, **Nemotron 3.5 Super VL**, and Google **Gemma 4** variants at $0/M. Free variants remain rate-limited; do not treat the free catalog as permanent.
+- **DeepSeek integrated Search/Fetch calls changed.** Starting **November 18, 2026 at 12:00 Beijing time**, model-triggered Search and Fetch calls no longer carry a separate tool charge. Returned content is still billed as model tokens.
+- **Alibaba Qwen4-Max-Preview expired.** Alibaba's update log says the preview was retired on **November 25, 2026**. The old ID routes to Qwen4-Max, but the preview discount no longer applies. Any active-deal wording for that preview should be considered expired.
+- **Xiaomi MiMo-V2.5 is deprecated.** Xiaomi's current pricing page says V2.5 and V2.5-Pro were deprecated on October 21. The current overseas prices are **MiMo-V2.6-Flash: $0.14 input / $0.28 output, $0.0028 cache hit** and **MiMo-V2.6-Pro: $0.435 / $0.87, $0.0036 cache hit**. Batch prices are lower.
+- **Tencent TokenHub current reference.** The international TokenHub table lists **GLM-5.3-Flash at $0.11116 input / $0.38907 output / $0.03196 cache**. This is Tencent TokenHub pricing, not a claim about every Tencent product or direct provider account.
+- **Azure DeepSeek public numeric pricing is not currently published.** Microsoft's public table shows '$-' for the visible DeepSeek V4 Pro/V4 Flash input, cache and output fields. Do not carry forward older numeric Azure prices without a fresh signed-in quote or catalog result.
+- **OpenCode Go remains $10/month.** The current landing page still displays DeepSeek V4.1 Flash with a temporary 4x usage display, but the model list and promotional multipliers are subject to change.
+
+Sources: [OpenRouter free models](https://openrouter.ai/collections/free-models), [DeepSeek pricing](https://api-docs.deepseek.com/quick_start/pricing/), [Alibaba Token Plan updates](https://help.aliyun.com/en/model-studio/token-plan-product-updates), [Xiaomi pricing](https://mimo.mi.com/docs/price), [Tencent TokenHub](https://indonesia.tencentcloud.com/pt/document/product/1300/78937), [Azure Foundry DeepSeek pricing](https://azure.microsoft.com/en-us/pricing/details/ai-foundry-models/deepseek/), [OpenCode Go](https://dev.opencode.ai/go).
