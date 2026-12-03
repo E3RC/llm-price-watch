@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "LLM Price Watch — November 30, 2026"
-date: 2026-11-30 12:00:00 -0500
+date: 2026-11-30 00:00:00 -0500
 summary: "November's market snapshot: OpenRouter's free catalog has rotated, DeepSeek search and fetch calls are now free, Alibaba retired the Qwen4-Max preview, Xiaomi moved from MiMo-V2.5 to V2.6, and OpenCode Go remains a $10 coding-agent subscription."
 ---
 
